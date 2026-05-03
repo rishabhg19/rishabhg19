@@ -1,6 +1,6 @@
 # Hi, I'm Rishabh 👋
 
-💻 Geospatial Solutions Engineer | Data Engineering | Backend Systems
+💻 Solution Engineer | Spatial Data | Command Line Tooling | Backend Systems
 
 I build data-driven systems, scalable pipelines, and intelligent applications—from ETL frameworks to AI-powered tools.
 
